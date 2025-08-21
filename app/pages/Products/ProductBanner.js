@@ -5,7 +5,7 @@ export default function ProductBanner() {
   return (
     <div className="w-full">
       <div
-        className="bg-[linear-gradient(to_bottom,rgba(0,0,0,0.85),rgba(0,0,0,0.4)),url('/products/skin-care-banner.png')] bg-cover bg-no-repeat bg-center flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8 md:bg-fixed"
+        className="bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.1)),url('/products/skin-care-banner.png')] bg-cover bg-no-repeat bg-center flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8 md:bg-fixed"
         style={{
           minHeight: 'calc(100vh - 4rem)', // Account for navbar h-16
           '@media (min-width: 640px)': {
